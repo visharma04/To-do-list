@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To do list</title>
+    <style>
+       *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#667eea,#764ba2);
+}
+
+/* main container */
+.outer-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* card style */
+.inner-container{
+    background: white;
+    width: 420px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* heading */
+#heading{
+    font-size: 32px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* input field */
+#todo-input{
+    width: 70%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 16px;
+}
+
+/* button */
+#add-btn{
+    padding: 10px 15px;
+    border: none;
+    background: #667eea;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+#add-btn:hover{
+    background: #5563d6;
+}
+
+/* todo list */
+#todo-list{
+    list-style: none;
+    margin-top: 20px;
+}
+
+/* todo items */
+#todo-list li{
+    background: #f5f5f5;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* delete button */
+#todo-list button{
+    background: #ff4d4d;
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#todo-list button:hover{
+    background: #e63939;
+}
+
+    </style>
+</head>
+<body>
+    <div class="outer-container">
+       <div class="inner-container">
+         <h1 class="_pad _mar" id="heading">Simple to do list</h1>
+    <!-- input and button to add new tools -->
+     <input type="text" name="" id="todo-input" placeholder="Enter a todo and press enter " class="_pad _mar">
+     <button id="add-btn" class="_pad _mar">Add</button>
+     <ul id="todo-list" class="_pad _mar"></ul>
+       </div>
+    </div>
+
+     <script src="script.js"></script>
+</body>
+</html>
